@@ -1,0 +1,110 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins' , sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+.quiz-container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    width: 480px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+    padding: 35px;
+    text-align: center;
+    color: #fff;
+    animation: container 1.5s ease-in-out;
+}
+
+@keyframes container {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.quiz-container h1 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #ffdf6b;
+    text-shadow: 0 0 10px rgba(255,223,107,0.6);
+}
+
+#question {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+ul {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+ul li {
+    margin: 12px 0;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+ul li:hover {
+    background: rgba(255, 255, 255, 0.25);
+    transform: translateX(5px);
+}
+
+label {
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+input[type="radia"] {
+    display: none;
+}
+
+ul li input:checked + label {
+    font-weight: bold;
+    color: #ffdf6b;
+    text-shadow: 0 0 5px rgba(255,223,107,0.8);
+}
+
+button {
+    background: linear-gradient(135deg, #ff6a00, #ee0979);
+    color: #FFF;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+    width: 100%;
+    box-shadow:  0 5px 15px rgba(0,0,0,0.4);
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ee0979, #ff6a00);
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
